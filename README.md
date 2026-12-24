@@ -137,7 +137,17 @@ Complete **3-tier application** (**Nginx Frontend**, **FastAPI Backend**, **Post
 ### 5. 🤖 [`devops-mlops-ai-assistant`](https://github.com/yogesdev99/devops-mlops-ai-assistant)
 **MLOps & Applied AI** starter combining **MLflow** experiment tracking, **Kubeflow Pipelines (KFP v2)**, a containerized **FastAPI** anomaly-detection API for AKS, and an offline **RAG runbook triage assistant** over DevOps Markdown runbooks.
 
-<sub>Additional repos: [`terraform_code_vm_module`](https://github.com/yogesdev99/terraform_code_vm_module) · [`StreamFlix`](https://github.com/yogesdev99/StreamFlix) · [`My_learnig_diagrma`](https://github.com/yogesdev99/My_learnig_diagrma) · [`terraform_class`](https://github.com/yogesdev99/terraform_class)</sub>
+<sub>Additional repos: [`terraform_code_vm_module`](https://github.com/yogesdev99/terraform_code_vm_module) · [`My_learnig_diagrma`](https://github.com/yogesdev99/My_learnig_diagrma) · [`terraform_class`](https://github.com/yogesdev99/terraform_class)</sub>
+
+---
+
+## 🌐 Deployed Projects & Case Studies
+
+| Project | Stack & Deployment | Highlights |
+|---|---|---|
+| 📊 [**NextOps Industrial Dashboard**](https://github.com/devopsinsiders/nextops-dashboard) | React 19 · TypeScript · Vite 8 · Tailwind CSS · Nginx · Docker · Azure VM | Condition-monitoring dashboard deployed on **Azure Ubuntu VM** with **Nginx** reverse/static hosting, Node.js 20 LTS, NSG rules (`80`/`22`), `Dockerfile`, and live Query Service + Copilot API integration *(upstream reference project)*. |
+| 🎥 [**StreamFlix**](https://github.com/yogesdev99/StreamFlix) | Web Front-End · HTML/CSS · Linux Deployment | Netflix-inspired streaming platform repository with responsive navigation and dedicated **Linux deployment documentation** (`README-Linux.md`). |
+| 🚀 [**Cloud-Native 3-Tier AKS App**](https://github.com/yogesdev99/cloud-native-3tier-aks-app) | Nginx · FastAPI · PostgreSQL · Docker · Helm · ArgoCD · Prometheus | End-to-end 3-tier microservices deployment on **Azure Kubernetes Service (AKS)** with GitOps sync, HPA auto-scaling, and latency alerting. |
 
 ---
 
