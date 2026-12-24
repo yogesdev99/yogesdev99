@@ -143,9 +143,10 @@ Complete **3-tier application** (**Nginx Frontend**, **FastAPI Backend**, **Post
 
 ## 🌐 Deployed Projects & Case Studies
 
-### 1. 📊 NextOps Industrial (3-Tier Platform) — Azure VM + Azure DevOps CI/CD
+### 1. 📊 [`next-ops`](https://github.com/yogesdev99/next-ops) — 3-Tier Azure VM + Azure DevOps CI/CD
 Automated end-to-end build and deployment of the **NextOps Industrial** 660 MW thermal power generation digital-twin platform onto **Azure Ubuntu VMs** using **Nginx** and a two-stage **Azure DevOps YAML pipeline** (`BUILD` → artifact publish → `DEPLOYEMENT`, passing in `1m 33s`).
 
+* **Deployment & CI/CD Repo:** [`yogesdev99/next-ops`](https://github.com/yogesdev99/next-ops) — `azure-pipelines.yml`, Nginx config, VM bootstrap scripts & architecture docs
 * **Frontend UI:** [`devopsinsiders/nextops-dashboard`](https://github.com/devopsinsiders/nextops-dashboard) — React 19, TypeScript, Vite 8, Tailwind CSS, Nginx & Docker (Port `80`)
 * **Backend API:** [`devopsinsiders/nextops-query-service`](https://github.com/devopsinsiders/nextops-query-service) — Python **FastAPI** telemetry query service & Docker (Port `8000`)
 * **Database Layer:** [`devopsinsiders/nextops-database`](https://github.com/devopsinsiders/nextops-database) — **PostgreSQL** (`pgcrypto`, `telemetry` & `alarms` schemas for 12 plant subsystems; VM IaaS or **Azure Database for PostgreSQL – Flexible Server** PaaS, Port `5432`)
@@ -161,7 +162,7 @@ Automated end-to-end build and deployment of the **NextOps Industrial** 660 MW t
 
 | Project | Stack & Deployment | Highlights |
 |---|---|---|
-| 📊 **NextOps Industrial** ([Frontend](https://github.com/devopsinsiders/nextops-dashboard) · [Backend](https://github.com/devopsinsiders/nextops-query-service) · [DB](https://github.com/devopsinsiders/nextops-database)) | React 19 · FastAPI · PostgreSQL · Nginx · Docker · Azure VM · Azure DevOps Pipelines | Live **660 MW Digital Twin** 3-tier platform deployed via **Azure DevOps YAML CI/CD** (`nextops-dashboard-frontend`: `BUILD` 37s → `DEPLOYEMENT` 34s) with NSG rules (`80`/`8000`/`5432`/`22`) *(upstream source repos)*. |
+| 📊 [**NextOps Industrial**](https://github.com/yogesdev99/next-ops) ([Frontend](https://github.com/devopsinsiders/nextops-dashboard) · [Backend](https://github.com/devopsinsiders/nextops-query-service) · [DB](https://github.com/devopsinsiders/nextops-database)) | React 19 · FastAPI · PostgreSQL · Nginx · Docker · Azure VM · Azure DevOps Pipelines | Live **660 MW Digital Twin** 3-tier platform deployed via **Azure DevOps YAML CI/CD** (`nextops-dashboard-frontend`: `BUILD` 37s → `DEPLOYEMENT` 34s) with NSG rules (`80`/`8000`/`5432`/`22`). |
 | 🎥 [**StreamFlix**](https://github.com/yogesdev99/StreamFlix) | Web Front-End · HTML/CSS · Linux Deployment | Netflix-inspired streaming platform repository with responsive navigation and dedicated **Linux deployment documentation** (`README-Linux.md`). |
 | 🚀 [**Cloud-Native 3-Tier AKS App**](https://github.com/yogesdev99/cloud-native-3tier-aks-app) | Nginx · FastAPI · PostgreSQL · Docker · Helm · ArgoCD · Prometheus | End-to-end 3-tier microservices deployment on **Azure Kubernetes Service (AKS)** with GitOps sync, HPA auto-scaling, and latency alerting. |
 
