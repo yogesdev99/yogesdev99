@@ -122,17 +122,22 @@ flowchart TD
 
 ## 🚀 Featured Repositories
 
-### 1. 🏗️ [`terraform_code_vm_module`](https://github.com/yogesdev99/terraform_code_vm_module)
-Modular **Terraform** codebase for provisioning and managing **Azure Virtual Machines**, separating environment configuration (`environment/`) from reusable modules (`resource_group`, `virtual_network`, `sub_network`, `network_interface`, `virtul_machine`).
+### 1. 🏗️ [`azure-terraform-landing-zone`](https://github.com/yogesdev99/azure-terraform-landing-zone)
+Modular **Terraform parent/child architecture** for **Microsoft Azure Landing Zones** (`dev`, `staging`, `prod`) covering Resource Groups, VNets/NSGs/Bastion, Key Vault, Storage, AKS, Linux VM, Azure SQL, and Log Analytics with shift-left CI (`fmt`, `validate`, `tfsec`, `Checkov`).
 
-### 2. 🎥 [`StreamFlix`](https://github.com/yogesdev99/StreamFlix)
-Netflix-inspired streaming platform repository featuring a sleek front-end layout along with dedicated **Linux setup documentation** (`README-Linux.md`).
+### 2. 🛡️ [`devsecops-pipeline-templates`](https://github.com/yogesdev99/devsecops-pipeline-templates)
+Reusable **Azure DevOps YAML** and **GitHub Actions** CI/CD templates embedding **GitLeaks**, **SonarQube**, **tfsec**, **Checkov**, **Trivy**, ACR push, and **AKS Helm** deployment approval gates.
 
-### 3. 🧭 [`My_learnig_diagrma`](https://github.com/yogesdev99/My_learnig_diagrma)
-Visual **DevOps learning diagrams** built with `draw.io` breaking down the *why*, *what*, and *when* of DevOps workflows and adoption.
+### 3. 🐙 [`git-github-engineering-playbook`](https://github.com/yogesdev99/git-github-engineering-playbook)
+Enterprise **Git & GitHub workflow playbook** featuring Trunk-Based vs GitFlow guides, recovery cheat sheet, governance checklist, `CODEOWNERS`, PR/issue templates, and automated conventional-commit & PR-labeler workflows.
 
-### 4. 📘 [`terraform_class`](https://github.com/yogesdev99/terraform_class)
-Structured **Terraform** class notes, lab exercises, and reference documentation captured while building hands-on IaC patterns.
+### 4. 🚀 [`cloud-native-3tier-aks-app`](https://github.com/yogesdev99/cloud-native-3tier-aks-app)
+Complete **3-tier application** (**Nginx Frontend**, **FastAPI Backend**, **PostgreSQL**) with local **Docker Compose**, Kubernetes **Helm Chart** (`dev`/`prod`, HPA, Ingress), **ArgoCD GitOps** manifests, and **Prometheus** ServiceMonitor alerts.
+
+### 5. 🤖 [`devops-mlops-ai-assistant`](https://github.com/yogesdev99/devops-mlops-ai-assistant)
+**MLOps & Applied AI** starter combining **MLflow** experiment tracking, **Kubeflow Pipelines (KFP v2)**, a containerized **FastAPI** anomaly-detection API for AKS, and an offline **RAG runbook triage assistant** over DevOps Markdown runbooks.
+
+<sub>Additional repos: [`terraform_code_vm_module`](https://github.com/yogesdev99/terraform_code_vm_module) · [`StreamFlix`](https://github.com/yogesdev99/StreamFlix) · [`My_learnig_diagrma`](https://github.com/yogesdev99/My_learnig_diagrma) · [`terraform_class`](https://github.com/yogesdev99/terraform_class)</sub>
 
 ---
 
