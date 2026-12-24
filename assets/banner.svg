@@ -49,22 +49,22 @@
   </g>
 
   <!-- Status Pill -->
-  <rect x="64" y="48" width="350" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="64" y="48" width="380" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
   <circle cx="84" cy="62" r="5" fill="#10b981">
     <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
   </circle>
   <text x="98" y="67" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#cbd5e1" letter-spacing="1.2">
-    YOGESH KUMAR  •  DEVOPS &amp; AZURE
+    YOGESH KUMAR  •  SENIOR CLOUD DEVOPS
   </text>
 
   <!-- Main Headline -->
   <text x="64" y="130" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
-    Azure DevSecOps · Terraform · CI/CD
+    Azure · Terraform · AKS · DevSecOps
   </text>
 
   <!-- Subtitle -->
-  <text x="64" y="170" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="18" font-weight="500" fill="#94a3b8" letter-spacing="0.3">
-    10+ Years in DevOps  |  Azure Administration  |  Infrastructure as Code  |  Linux
+  <text x="64" y="170" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="17" font-weight="500" fill="#94a3b8" letter-spacing="0.3">
+    GitOps (ArgoCD)  |  CI/CD Pipelines  |  Observability  |  MLOps (MLflow / Kubeflow)
   </text>
 
   <!-- Bottom Accent Bar -->

@@ -14,6 +14,6 @@
   <rect width="1200" height="90" rx="12" fill="url(#footerBg)"/>
   <rect x="0" y="0" width="1200" height="2" fill="url(#footerLine)" opacity="0.8"/>
   <text x="600" y="51" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14" font-weight="600" fill="#94a3b8" letter-spacing="1.5">
-    INFRASTRUCTURE AS CODE  •  SECURE BY DEFAULT  •  AUTOMATED DELIVERY
+    INFRASTRUCTURE AS CODE  •  GITOPS &amp; DEVSECOPS  •  OBSERVABLE IN PRODUCTION
   </text>
 </svg>

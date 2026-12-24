@@ -1,25 +1,30 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Yogesh Kumar — Azure DevSecOps, Terraform & CI/CD Banner" width="100%" />
+<img src="./assets/banner.svg" alt="Yogesh Kumar — Senior Cloud DevOps Engineer Banner" width="100%" />
 
 <br/>
 
 <a href="https://github.com/yogesdev99">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=880&height=54&lines=DevOps+Engineer+%7C+10%2B+Years+of+Hands-On+Experience;Microsoft+Azure+Administrator+%26+Azure+DevSecOps;Modular+Terraform+IaC+%7C+Multi-Environment+Provisioning;GitHub+CI%2FCD+Pipelines+%7C+Linux+Systems+%26+Automation" alt="Animated DevOps Headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=880&height=54&lines=Senior+Cloud+DevOps+Engineer+%7C+10%2B+Yrs+IT+%2F+4%2B+Yrs+Azure+DevOps;Microsoft+Azure+%7C+Terraform+%7C+Bicep+%7C+Azure+Landing+Zones;Kubernetes+(AKS)+%7C+Docker+%7C+Helm+%7C+GitOps+with+ArgoCD;DevSecOps+CI%2FCD+%7C+SonarQube+%7C+tfsec+%7C+Checkov+%7C+Azure+DevOps;Observability+%26+MLOps+%7C+Prometheus+%7C+Grafana+%7C+MLflow+%7C+Kubeflow" alt="Animated Senior DevOps Headline" />
 </a>
 
-### 🔐 Azure Administration · DevSecOps · Terraform IaC · CI/CD Pipelines
+### 🔐 Senior Cloud DevOps Engineer · Azure · AKS & GitOps · DevSecOps
 
-**10+ Years Experience · Reusable Infrastructure Modules · GitHub Automation · Linux**
+**10+ Years IT/Operations · 4+ Years Azure DevOps · IaC · Observability · MLOps**
 
 <p>
+  <a href="https://www.linkedin.com/in/yogesh-kumar" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
   <a href="https://github.com/yogesdev99?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories"/>
   </a>
-  <a href="mailto:yogesh.yogi.dev@gmail.com">
+  <a href="mailto:yogeshyogiraj9@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
+
+<sub>📍 Hyderabad / Ranchi, India</sub>
 
 </div>
 
@@ -27,49 +32,52 @@
 
 ## 👨‍💻 Engineering Overview
 
-DevOps Engineer with **10+ years of experience** focused on building, administering, and automating reliable cloud infrastructure—turning manual provisioning into **modular, repeatable, and secure** workflows across **Microsoft Azure**, **Terraform**, **GitHub**, and **Linux**.
+**Senior DevOps & Cloud Engineer** with **10+ years** of overall IT/Operations experience, including **4+ years** specializing in **Microsoft Azure**, **Infrastructure as Code (Terraform / Bicep)**, **Kubernetes (AKS)**, and **DevSecOps pipelines**. Proven track record delivering multi-stage CI/CD automation, **GitOps with ArgoCD**, enterprise observability (**Prometheus / Grafana / Azure Monitor**), scalable microservices, and automated **AI/ML deployments (MLflow / Kubeflow)** for high-availability production systems.
 
-* ☁️ **Azure Administration:** Provisioning and managing core Azure resources including Resource Groups, Virtual Networks, Subnets, Network Interfaces, and Virtual Machines across `dev`, `test`, and `prod` environments.
-* 🏗️ **Infrastructure as Code (Terraform):** Structuring reusable Terraform modules separated from environment configurations for clean, maintainable, and scalable infrastructure delivery.
-* 🔄 **CI/CD & GitHub Workflows:** Designing automated pipelines and version-controlled delivery workflows that bring consistency from commit to deployment.
-* 🔐 **Azure DevSecOps & Linux:** Embedding security practices across infrastructure and pipelines while operating and automating Linux-based workloads.
+* ☁️ **Cloud & Infrastructure as Code:** Designing and automating **Azure Landing Zones**, VNets, Subnets, NSGs, Azure Bastion, VMs, Blob Storage, Azure SQL, and Key Vaults using **Terraform**, **Bicep**, and **ARM Templates** — cutting environment creation time by **60%**.
+* 🚢 **Containers, AKS & GitOps:** Operating production **Azure Kubernetes Service (AKS)** clusters with **Docker**, **Helm Charts**, **ArgoCD**, Ingress Controllers, cluster auto-scaling, Pod Security, and zero-downtime rolling updates.
+* 🛡️ **CI/CD & DevSecOps:** Building multi-stage **Azure DevOps (YAML & Classic)** and **GitHub Actions** pipelines with shift-left **SonarQube**, **tfsec**, **Checkov**, and dependency scanning gates before release.
+* 📊 **Observability & SRE:** Implementing centralized monitoring and real-time alerting with **Prometheus**, **Grafana**, **Azure Monitor**, and **Log Analytics** — improving incident **MTTD by 35%**.
+* 🤖 **MLOps & AI/ML Lifecycle:** Automating containerized model deployment and monitoring workflows using **MLflow** and **Kubeflow**.
 
 ---
 
-## 🧭 Infrastructure & Delivery Blueprint
+## 🧭 Architecture & Delivery Blueprint
 
 ```mermaid
 flowchart TD
-    subgraph Core["🏛️ Planning & Environment Design"]
-        A[DevOps Architecture & Diagrams] --> B[Environment Separation]
-        B --> C[Dev / Test / Prod Configs]
+    subgraph Core["🏛️ Cloud & IaC Foundation"]
+        A[Azure Landing Zones] --> B[Terraform / Bicep / ARM]
+        B --> C[VNets, NSGs, Bastion & Storage]
+        B --> D[Key Vault & Azure SQL]
     end
 
-    subgraph IaC["🏗️ Modular Terraform IaC"]
-        C --> D[Reusable Terraform Modules]
-        D --> E[Resource Group & VNet]
-        D --> F[Subnet, NIC & Azure VM]
+    subgraph DevSecOps["🛡️ CI/CD & DevSecOps"]
+        E[Azure DevOps YAML & GitHub Actions] --> F[SonarQube, tfsec & Checkov]
+        F --> G[Entra ID, RBAC & Azure Policy]
+        G --> H[Artifact Management & Approval Gates]
     end
 
-    subgraph CICD["🔄 GitHub & DevSecOps Pipeline"]
-        A --> G[Git Version Control]
-        G --> H[CI/CD Automation]
-        H --> I[Security & Quality Checks]
+    subgraph Platform["🚢 AKS, GitOps & MLOps"]
+        H --> I[ArgoCD GitOps Sync]
+        I --> J[AKS + Helm Microservices]
+        I --> K[MLflow & Kubeflow Pipelines]
     end
 
-    subgraph Runtime["⚙️ Azure & Linux Runtime"]
-        E --> J[Cloud Infrastructure]
-        F --> J
-        I --> J
-        J --> K[Linux Workloads & Operations]
+    subgraph Obs["📊 Observability & Reliability"]
+        C --> L[Production Runtime]
+        D --> L
+        J --> L
+        K --> L
+        L --> M[Prometheus, Grafana & Azure Monitor]
     end
 
     classDef blue fill:#0B1F3A,stroke:#0078D4,stroke-width:2px,color:#fff;
     classDef green fill:#052e16,stroke:#10b981,stroke-width:2px,color:#fff;
     classDef purple fill:#2e1065,stroke:#a855f7,stroke-width:2px,color:#fff;
-    class A,B,C,D,E,F blue;
-    class J,K green;
-    class G,H,I purple;
+    class A,B,C,D blue;
+    class J,L,M green;
+    class E,F,G,H,I,K purple;
 ```
 
 ---
@@ -79,21 +87,36 @@ flowchart TD
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=azure,terraform,github,githubactions,git,linux,bash,powershell&perline=8" alt="Technology Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,githubactions,git,linux,bash,powershell,python,grafana,prometheus&perline=6" alt="Technology Stack Icons" />
 </a>
 
 </div>
 
 <br/>
 
-| Domain | Skills & Tooling |
+| Domain | Skills, Frameworks & Enterprise Tooling |
 |---|---|
-| ☁️ **Azure Administration** | Microsoft Azure, Resource Groups, Virtual Networks (VNet), Subnets, Network Interfaces (NIC), Public IPs, Virtual Machines (VM) |
-| 🏗️ **Infrastructure as Code** | Terraform, reusable module architecture, environment separation (`dev` / `test` / `prod`), variables & `tfvars` management |
-| 🔄 **CI/CD & Source Control** | Git, GitHub, GitHub Actions, CI/CD pipelines, branch & release workflows |
-| 🔐 **Azure DevSecOps** | Security-first pipeline design, access governance, infrastructure review, secrets hygiene |
-| 🐧 **Operating Systems & Scripting** | Linux administration, Bash shell scripting, PowerShell automation |
-| 📊 **Architecture & Documentation** | Draw.io architecture diagrams, operational READMEs, structured runbooks & learning notes |
+| ☁️ **Cloud & IaC** | Microsoft Azure, Terraform, Bicep, ARM Templates, Azure Landing Zones, VNets, Subnets, NSG, Azure Bastion, Virtual Machines, Blob Storage, Azure SQL |
+| 🔄 **CI/CD & DevSecOps** | Azure DevOps (YAML & Classic Pipelines), GitHub Actions, Git, Branching Strategies, SonarQube, `tfsec`, `Checkov`, Dependency Scanning, Artifact Management |
+| 🚢 **Containers & Orchestration** | Azure Kubernetes Service (AKS), Docker, Helm Charts, ArgoCD (GitOps), Microservices Architecture, Ingress Controllers, Cluster Auto-scaling, Pod Security |
+| 🔐 **Identity, Governance & Security** | Azure Key Vault, Role-Based Access Control (RBAC), Microsoft Entra ID (Azure AD), Network Security Groups, Managed Identities, Azure Policy |
+| 📊 **Observability & SRE** | Azure Monitor, Log Analytics, Prometheus, Grafana, centralized logging, real-time alerting, high-availability operations |
+| 🤖 **Scripting & MLOps** | PowerShell, Azure CLI, Bash, Python, MLflow, Kubeflow (AI/ML lifecycle deployment & monitoring) |
+
+---
+
+## 💼 Experience Highlights & Impact
+
+* **Vodafone Idea Limited (V!) — System Admin Ops / DevOps Engineer** *(Jun 2022 – Present · Hyderabad)*
+  * Cut Azure environment provisioning time by **60%** using modular **Terraform** and **Bicep** templates across AKS, VMs, VNets, and Key Vaults.
+  * Reduced pre-release vulnerabilities by embedding **SonarQube**, **tfsec**, and **Checkov** gates into multi-stage **Azure DevOps YAML** pipelines.
+  * Managed production **AKS** clusters via **ArgoCD (GitOps)** with RBAC, secrets management, and zero-downtime rolling updates.
+  * Improved incident **MTTD by 35%** with centralized monitoring and alerting across **Prometheus**, **Grafana**, and **Azure Monitor**.
+  * Automated containerized AI/ML model deployment and monitoring workflows with **MLflow** and **Kubeflow**.
+* **Vodafone Idea Limited (V!) — Nokia RAN Change Management Executive** *(Feb 2019 – Apr 2022 · Hyderabad)*
+  * Led node software upgrades, parameter changes, and XML rollouts for virtualized telecom infrastructure with shell/automation scripting.
+* **Nokia / Vodafone Mobile Services — OMCR Executive & RF Operations** *(Aug 2015 – Feb 2019 · Patna & Muzaffarpur)*
+  * Maintained **99.99% system availability** across 24/7 high-availability Ericsson/Amdocs network operations.
 
 ---
 
@@ -115,19 +138,18 @@ Structured **Terraform** class notes, lab exercises, and reference documentation
 
 ## 🔒 How I Approach DevSecOps
 
-* **Modular Infrastructure as Code:** Separate reusable Terraform modules from environment-specific values so deployments stay consistent across `dev`, `test`, and `prod`.
-* **Automation First:** Replace repetitive manual Azure portal changes with version-controlled code and CI/CD pipelines.
-* **Security Embedded Early:** Apply DevSecOps checks and least-privilege practices directly into repositories and delivery workflows.
-* **Clarity Through Documentation:** Pair infrastructure code with architecture diagrams and clear setup guides so teams can onboard and troubleshoot quickly.
+* **Shift-Left Security:** Run `SonarQube`, `tfsec`, `Checkov`, and dependency scans directly inside CI/CD pipelines so issues are caught before merge and release.
+* **Zero-Trust Governance:** Enforce least-privilege access with **Microsoft Entra ID**, **RBAC**, **Managed Identities**, **Azure Key Vault**, **NSGs**, and **Azure Policy**.
+* **Immutable IaC & GitOps:** Provision Azure infrastructure declaratively with **Terraform** and **Bicep**, and synchronize **AKS** workloads continuously via **ArgoCD**.
+* **Observability by Default:** Pair every deployment with **Prometheus**, **Grafana**, **Azure Monitor**, and **Log Analytics** telemetry to minimize **MTTD**.
+* **Production-Grade MLOps:** Treat AI/ML models like production services with automated **MLflow** and **Kubeflow** lifecycles in containerized environments.
 
 ---
 
-## 🎯 Current Focus
+## 🎓 Education & Training
 
-* Expanding modular **Terraform** frameworks for **Microsoft Azure** infrastructure provisioning.
-* Strengthening **Azure DevSecOps** automation and **GitHub Actions** CI/CD pipelines.
-* Documenting real-world **DevOps architectures** and **Linux** operational guides.
-* Sharing practical hands-on labs and reference repositories for the DevOps community.
+* **B.Tech in Electronics & Communication (ECE)** — Cambridge Institute of Technology, Ranchi (CGPA: 7.3) · *2015*
+* **Certifications & Training:** Red Hat Enterprise Linux Fundamentals · Cloud Computing Basics & TCP/IP Networking
 
 ---
 
@@ -144,15 +166,16 @@ Structured **Terraform** class notes, lab exercises, and reference documentation
 
 ## 🤝 Connect
 
-Open to collaborating on **Microsoft Azure**, **Terraform IaC**, **DevSecOps**, and **CI/CD Automation** projects.
+Open to collaborating on **Azure Cloud Architecture**, **Terraform / Bicep IaC**, **AKS & ArgoCD GitOps**, **DevSecOps**, and **MLOps** projects.
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-yogesh.yogi.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogesh.yogi.dev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogesh-kumar)
+[![Email](https://img.shields.io/badge/Email-yogeshyogiraj9%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogeshyogiraj9@gmail.com)
 [![GitHub](https://img.shields.io/badge/Follow-yogesdev99-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yogesdev99)
 
 <br/>
 
-<img src="./assets/footer.svg" alt="DevOps & Azure DevSecOps Footer" width="100%" />
+<img src="./assets/footer.svg" alt="DevOps, GitOps & DevSecOps Footer" width="100%" />
 
 </div>
