@@ -143,9 +143,21 @@ Complete **3-tier application** (**Nginx Frontend**, **FastAPI Backend**, **Post
 
 ## 🌐 Deployed Projects & Case Studies
 
+### 1. 📊 NextOps Industrial Dashboard — Azure VM + Azure DevOps CI/CD
+Automated end-to-end build and deployment of the [**NextOps Industrial**](https://github.com/devopsinsiders/nextops-dashboard) thermal power generation digital-twin dashboard onto an **Azure Ubuntu VM** (served via **Nginx**) using a two-stage **Azure DevOps YAML pipeline** (`BUILD` → artifact publish → `DEPLOYEMENT`, passing in `1m 33s`).
+
+<div align="center">
+
+<img src="./assets/nextops-dashboard.jpg" alt="NextOps Industrial Dashboard live on Azure VM" width="49%" />
+<img src="./assets/nextops-pipeline.jpg" alt="Azure DevOps CI/CD Pipeline passing BUILD and DEPLOYMENT stages" width="49%" />
+
+</div>
+
+<br/>
+
 | Project | Stack & Deployment | Highlights |
 |---|---|---|
-| 📊 [**NextOps Industrial Dashboard**](https://github.com/devopsinsiders/nextops-dashboard) | React 19 · TypeScript · Vite 8 · Tailwind CSS · Nginx · Docker · Azure VM | Condition-monitoring dashboard deployed on **Azure Ubuntu VM** with **Nginx** reverse/static hosting, Node.js 20 LTS, NSG rules (`80`/`22`), `Dockerfile`, and live Query Service + Copilot API integration *(upstream reference project)*. |
+| 📊 [**NextOps Industrial Dashboard**](https://github.com/devopsinsiders/nextops-dashboard) | React 19 · TypeScript · Vite 8 · Tailwind CSS · Nginx · Azure VM · Azure DevOps Pipelines | Live **660 MW Digital Twin** telemetry UI deployed via **Azure DevOps YAML CI/CD** (`nextops-dashboard-frontend`: `BUILD` 37s → `DEPLOYEMENT` 34s) with NSG rules (`80`/`22`) and NextOps Copilot *(upstream UI source)*. |
 | 🎥 [**StreamFlix**](https://github.com/yogesdev99/StreamFlix) | Web Front-End · HTML/CSS · Linux Deployment | Netflix-inspired streaming platform repository with responsive navigation and dedicated **Linux deployment documentation** (`README-Linux.md`). |
 | 🚀 [**Cloud-Native 3-Tier AKS App**](https://github.com/yogesdev99/cloud-native-3tier-aks-app) | Nginx · FastAPI · PostgreSQL · Docker · Helm · ArgoCD · Prometheus | End-to-end 3-tier microservices deployment on **Azure Kubernetes Service (AKS)** with GitOps sync, HPA auto-scaling, and latency alerting. |
 
